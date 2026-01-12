@@ -1,0 +1,12 @@
+# Raw data
+data/raw/
+
+# Vector DB / embeddings
+vector_store/
+*.parquet
+
+
+venv/
+__pycache__/
+
+data/processed/
